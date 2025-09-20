@@ -1,0 +1,3 @@
+We try to reduce students stress somewhat by heping them if they lost something precious on the college/hostle grounds.
+There are two sections where you can go to one is the LOST section and the other is the FOUND section. You can inform other people about what precious belonging you’ve lost and ask your fellow students for help and if you’ve found something then you can be of help to somebody else. Both the sections have their respective instructions.
+And the faculty involvement in this procedure is about nill, so it also helps in creating a strong bond between the kids and also to maintain transparency
